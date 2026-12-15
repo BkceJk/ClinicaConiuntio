@@ -1,9 +1,9 @@
 <?php
 // php/conn.php
-$host = "batxddo8kzlczqdjyzsv-mysql.services.clever-cloud.com"; 
-$user = "ueoxt0cwhrefat8q"; 
-$pass = "4SJmEOa4hmUA48aDUoUi"; 
-$db   = "batxddo8kzlczqdjyzsv";
+$host = "localhost"; 
+$user = "ivancand_usuariocentro"; 
+$pass = "lb5B(^D)j@1c8x-N"; 
+$db   = "ivancand_centro terapeutico";
 
 $conn = mysqli_connect($host, $user, $pass, $db);
 
